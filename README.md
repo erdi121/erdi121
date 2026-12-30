@@ -3,9 +3,6 @@
 I build software and business intelligence. I finished Software Engineering at EPOKA University in
 Tirana and am now doing a Master's in Business Intelligence and Data Science.
 
-I am looking for a full-time job in business intelligence, data or software development, in Albania
-or remote.
-
 My two main projects are about the same invented olive oil producer: one runs the mill, the other
 explains the numbers.
 
