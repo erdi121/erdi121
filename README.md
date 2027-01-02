@@ -3,7 +3,7 @@
 I build software and business intelligence. I finished Software Engineering at EPOKA University in
 Tirana and am now doing a Master's in Business Intelligence and Data Science.
 
-These are my projects. Three of them are live, so you can open them right now.
+These are my projects. Three of them are live, so you can try them in your browser.
 
 ### [road-to-euro-2028](https://github.com/erdi121/road-to-euro-2028)
 
@@ -52,6 +52,6 @@ the oil will run out, why quality rose and which orders lose money.
 
 Python, SQL, dbt, DuckDB, Power BI
 
-**[Open the live dashboard](https://kodra-estate.streamlit.app)**
+**[Open the live dashboard](https://kodra-estate.streamlit.app)**. If it sleeps, one click wakes it up.
 
 [![Net sales rose 24% and the margin grew from 33% to 49%](https://raw.githubusercontent.com/erdi121/erdi121/main/images/olive-oil-analytics.png)](https://kodra-estate.streamlit.app)
